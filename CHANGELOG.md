@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.2.1](https://github.com/cihelper/semanticrelease-plugin-uv/compare/v1.2.0...v1.2.1) (2026-12-26)
+
+### Bug Fixes
+
+* **deps:** update execa to v10 ([b120e8e](https://github.com/cihelper/semanticrelease-plugin-uv/commit/b120e8e9172687b095b35bca3276a334020e8ff3))
+
 ## [1.2.0](https://github.com/cihelper/semanticrelease-plugin-uv/compare/v1.1.0...v1.2.0) (2025-10-27)
 
 ### Features
